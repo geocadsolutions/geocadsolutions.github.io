@@ -1,22 +1,37 @@
 # GeoCAD Solutions
 
-> Herramientas AutoLISP para AutoCAD y cursos de QGIS para levantamientos planimétricos. Pago único, sin suscripción. Compatible con AutoCAD 2014 en adelante.
+> Software para AutoCAD: GeoCad Pack - Levantamientos Planimétricos. 6 herramientas instaladas e integradas en la barra Ribbon de AutoCAD (no scripts sueltos). Pago único, sin suscripción. Compatible con AutoCAD 2014-2026.
 
-## Páginas
+## Página principal
 
-- [Página principal](https://geocadsolutions.github.io/): Automatiza la creación de puntos, lotes, cotas y grillas con 5 herramientas AutoLISP. 5 EN 1.
-- [Herramientas](https://geocadsolutions.github.io/herramientas.html): GEOCOOR, GEOGRID, GEOCOTAS, GEOLOTES, GEOVERTEX y GEOPACK para AutoCAD.
-- [Curso de QGIS](https://geocadsolutions.github.io/Cursos-QGIS/): Aprende a georreferenciar planos, digitalizar parcelas, crear capas y exportar planos en QGIS.
+- [GeoCAD Solutions](https://geocadsolutions.github.io/): GeoCad Pack - Levantamientos Planimétricos, Lotizaciones y Topografía (próximamente).
 
-## Productos (precios en USD)
+## Producto vigente
 
-- GEOCOOR: $24.99 (cuadros de coordenadas UTM en AutoCAD)
-- GEOGRID: $14.99 (grillas para planos)
-- GEOCOTAS: $14.99 (acotado de polígonos en un clic)
-- GEOLOTES: $14.99 (creación de lotes)
-- GEOVERTEX: $8.99 (herramienta de vértices)
-- GEOPACK (5 en 1): $54.99
+- Nombre: GeoCad Pack - Levantamientos Planimétricos
+- Precio: 29.99 USD (antes 54.99 USD, -45%), IVA 15% incluido
+- Oferta: 01-27 diciembre 2026
+- Compra: https://payhip.com/b/WqHwZ
+- Instalación: instalador + código individual, integrado en la barra Ribbon de AutoCAD (sin APPLOAD ni archivos .LSP sueltos)
+- Herramientas (6): GEOCOOR, GEOVERTEX, GEOCOTAS, GEOGRID, GEOLOTES, GEOLINDEROS
+  - GEOCOOR: cuadros de coordenadas UTM
+  - GEOVERTEX: gestión de vértices
+  - GEOCOTAS: acotado de polígonos
+  - GEOGRID: grillas para planos
+  - GEOLOTES: creación de lotes
+  - GEOLINDEROS: genera la tabla de linderos y dimensiones del terreno a partir del polígono en AutoCAD, indicando colindante, desde qué punto hasta qué punto y la distancia de cada lado, en orden Norte, Sur, Este y Oeste
 
-## Información de contacto
+## Próximamente
 
-- Sitio: https://geocadsolutions.github.io/
+- GeoCad Pack - Lotizaciones
+- GeoCad Pack - Topografía
+
+## Contacto
+
+- WhatsApp ventas: +593 98 947 0044 (https://wa.me/593989470044)
+- WhatsApp soporte: +593 98 834 7255 (https://wa.me/593988347255)
+- Correo: geocad.solutions@outlook.com
+- Facebook: https://www.facebook.com/profile.php?id=61590627765898
+- Instagram: https://www.instagram.com/geocad.solutions/
+- TikTok: https://www.tiktok.com/@geocadsolutions?is_from_webapp=1&sender_device=pc
+- LinkedIn: https://www.linkedin.com/company/146529992/
