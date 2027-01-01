@@ -1,30 +1,21 @@
 # GeoCAD Solutions
 
-> Software para AutoCAD: GeoCad Pack - Levantamientos Planimétricos. 6 herramientas instaladas e integradas en la barra Ribbon de AutoCAD (no scripts sueltos). Pago único, sin suscripción. Compatible con AutoCAD 2014-2026.
+> Software para AutoCAD: packs de herramientas instaladas e integradas en la barra Ribbon de AutoCAD (no scripts sueltos). Pago ?nico, sin suscripci?n. Compatible con AutoCAD 2014-2026.
 
-## Página principal
+## P?gina principal
 
-- [GeoCAD Solutions](https://geocadsolutions.github.io/): GeoCad Pack - Levantamientos Planimétricos, Lotizaciones y Topografía (próximamente).
+- [GeoCAD Solutions](https://geocadsolutions.github.io/): GeoCad Pack - Levantamientos Planim?tricos, GeoCad Pack - Lotizaciones y GeoCad Pack - Topograf?a.
 
-## Producto vigente
+## Productos vigentes
 
-- Nombre: GeoCad Pack - Levantamientos Planimétricos
-- Precio: 29.99 USD (antes 54.99 USD, -45%), IVA 15% incluido
-- Oferta: hasta el 04 de enero de 2027
-- Compra: https://payhip.com/b/WqHwZ
-- Instalación: instalador + código individual, integrado en la barra Ribbon de AutoCAD (sin APPLOAD ni archivos .LSP sueltos)
-- Herramientas (6): GEOCOOR, GEOVERTEX, GEOCOTAS, GEOGRID, GEOLOTES, GEOLINDEROS
-  - GEOCOOR: cuadros de coordenadas UTM
-  - GEOVERTEX: gestión de vértices
-  - GEOCOTAS: acotado de polígonos
-  - GEOGRID: grillas para planos
-  - GEOLOTES: creación de lotes
-  - GEOLINDEROS: genera la tabla de linderos y dimensiones del terreno a partir del polígono en AutoCAD, indicando colindante, desde qué punto hasta qué punto y la distancia de cada lado, en orden Norte, Sur, Este y Oeste
+- GeoCad Pack - Levantamientos Planim?tricos (6 herramientas) ? $34.56 USD (IVA 15% incluido) ? https://payhip.com/b/WqHwZ
+  - GEOCOOR, GEOVERTEX, GEOCOTAS, GEOGRID, GEOLOTES, GEOLINDEROS
+  - GEOLINDEROS: genera la tabla de linderos y dimensiones del terreno a partir del pol?gono en AutoCAD, indicando colindante, desde qu? punto hasta qu? punto y la distancia de cada lado, en orden Norte, Sur, Este y Oeste.
+- GeoCad Pack - Lotizaciones (5 herramientas) ? $34.56 USD (IVA 15% incluido) ? https://payhip.com/b/jtOWL
+- GeoCad Pack - Topograf?a (5 herramientas) ? $34.56 USD (IVA 15% incluido) ? https://payhip.com/b/EW895
 
-## Próximamente
-
-- GeoCad Pack - Lotizaciones
-- GeoCad Pack - Topografía
+- Oferta: hasta el 03 de enero de 2027
+- Instalaci?n: instalador + c?digo individual, integrado en la barra Ribbon de AutoCAD (sin APPLOAD ni archivos .LSP sueltos)
 
 ## Contacto
 
