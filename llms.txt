@@ -10,7 +10,7 @@
 
 - Nombre: GeoCad Pack - Levantamientos Planimétricos
 - Precio: 29.99 USD (antes 54.99 USD, -45%), IVA 15% incluido
-- Oferta: 01-27 diciembre 2026
+- Oferta: hasta el 04 de enero de 2027
 - Compra: https://payhip.com/b/WqHwZ
 - Instalación: instalador + código individual, integrado en la barra Ribbon de AutoCAD (sin APPLOAD ni archivos .LSP sueltos)
 - Herramientas (6): GEOCOOR, GEOVERTEX, GEOCOTAS, GEOGRID, GEOLOTES, GEOLINDEROS
